@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  OWASP Dependency-Check Suppressions File
+  ─────────────────────────────────────────
+  Use this file to suppress known false-positive CVE findings that have been
+  manually reviewed and accepted as non-exploitable in this environment.
+
+  SEBI CSCRF requirement: every suppression MUST include:
+    - The CVE ID being suppressed
+    - The reviewer's justification (notes element)
+    - The date of review
+
+  Suppressions without a notes element will be flagged in the quarterly
+  CSCRF audit. Do NOT suppress CRITICAL CVEs without CTO sign-off.
+-->
+<suppressions xmlns="https://jeremylong.github.io/DependencyCheck/dependency-suppression.1.3.xsd">
+
+  <!--
+    Example suppression template — uncomment and fill in when needed:
+
+    <suppress>
+      <notes>
+        CVE-XXXX-XXXXX | Reviewed: YYYY-MM-DD | Reviewer: @your-github-handle
+        Justification: [Explain why this CVE is not exploitable in this deployment,
+        e.g., the vulnerable code path is not reachable, the affected feature is
+        disabled, or a compensating control is in place.]
+      </notes>
+      <cve>CVE-XXXX-XXXXX</cve>
+    </suppress>
+  -->
+
+</suppressions>

@@ -1,0 +1,6 @@
+# Dependencies for CI/CD pipeline scripts
+# Pinned for reproducible, auditable builds
+
+requests==2.32.3
+PyGithub==2.3.0
+anthropic==0.28.1

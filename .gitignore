@@ -1,0 +1,30 @@
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+.venv/
+venv/
+env/
+
+# ── Security scan outputs (generated at runtime, not committed) ───────────────
+trivy-results.json
+trivy-results.sarif
+security/owasp/dependency-check-report.json
+security/owasp/dependency-check-report.html
+security/cscrf_audit_report.json
+
+# ── Docker ────────────────────────────────────────────────────────────────────
+*.tar
+
+# ── IDE / OS ──────────────────────────────────────────────────────────────────
+.idea/
+.vscode/
+*.DS_Store
+.env
+.env.*

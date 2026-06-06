@@ -1,0 +1,6 @@
+# Application runtime dependencies
+# All versions pinned for reproducible, auditable builds (SEBI CSCRF requirement)
+
+Flask==3.0.3
+Werkzeug==3.0.3
+gunicorn==22.0.0
